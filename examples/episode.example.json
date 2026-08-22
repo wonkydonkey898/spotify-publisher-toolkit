@@ -1,0 +1,16 @@
+{
+  "show_alias": "YOUR_SHOW_ALIAS",
+  "episode_title": "Your episode title",
+  "source": {
+    "canonical_url": "https://www.youtube.com/watch?v=REPLACE_ME",
+    "video_id": "REPLACE_ME",
+    "channel": "YOUR_AUTHORIZED_CHANNEL"
+  },
+  "media_path": "C:/private-media/your-episode.mp4",
+  "thumbnail_path": "C:/private-media/your-thumbnail.jpg",
+  "description": "A concise description of the episode and links you are authorized to include.",
+  "authorization": {
+    "confirmed": true,
+    "note": "I hold the rights or permission to publish this source."
+  }
+}

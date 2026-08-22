@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local configuration and account data
+.env
+.env.*
+config.local.*
+accounts.local.*
+secrets/
+sessions/
+cookies/
+tokens/
+
+# User media and generated working files
+media/
+downloads/
+thumbnails/
+logs/
+reports/
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.jpg
+*.jpeg
+*.png
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
